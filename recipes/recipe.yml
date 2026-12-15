@@ -25,6 +25,7 @@ modules:
       packages:
         - micro
         - starship
+        - glibc-langpack-en
     group-install:
       packages:
         - virtualization
