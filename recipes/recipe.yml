@@ -25,12 +25,20 @@ modules:
       packages:
         - micro
         - starship
+    group-install:
+      packages:
+        - virtualization
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
         # "firefox" is the main package, "firefox-langpacks" is a dependency
         - firefox
         - firefox-langpacks # also remove firefox dependency (not required for all packages, this is a special case)
+
+  - type: systemd
+    system:
+      enabled:
+        - libvirtd.service
 
   - type: default-flatpaks
     configurations:
